@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>新HSK 1 | المنهج الشامل 500 كلمة</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&family=Cairo:wght@300;400;600;700;900&family=Noto+Sans+SC:wght@300;400;700&display=swap"
+    rel="stylesheet">
+  <link rel='stylesheet' href='css/style.css'>
+</head>
+
+<body>
+  <script>
+    window.onerror = function(message, source, lineno, colno, error) {
+      const errDiv = document.createElement('div');
+      errDiv.style.cssText = 'position:fixed;top:0;left:0;width:100%;background:red;color:white;padding:20px;z-index:999999;font-size:18px;direction:ltr;text-align:left;';
+      errDiv.innerHTML = '<b>JS Error:</b> ' + message + '<br><b>File:</b> ' + source + ':' + lineno + ':' + colno;
+      document.body.appendChild(errDiv);
+    };
+  </script>
+  <!-- SRS User Stats Header & Language -->
+  <div style="position: absolute; top: 10px; right: 10px; display: flex; gap: 10px; background: rgba(0,0,0,0.5); padding: 5px 15px; border-radius: 20px; color: white; z-index: 1000; align-items:center;">
+    <span id="user-xp" style="font-weight: bold; color: #ffeb3b;">0 XP</span>
+    <span id="user-streak" style="font-weight: bold; color: #ff9800;">🔥 1</span>
+  </div>
+  <div style="position: absolute; top: 10px; left: 10px; z-index: 1000;">
+    <button onclick="toggleLang()" style="background: rgba(255,255,255,0.2); border: 1px solid rgba(255,255,255,0.4); color: white; padding: 5px 15px; border-radius: 20px; cursor: pointer; font-weight: bold; transition: all 0.3s; backdrop-filter: blur(5px);">
+      <span id="lang-btn-text">🌐 English</span>
+    </button>
+  </div>
+  <!-- Modal -->
+  <div class="modal" id="modal">
+    <div class="min">
+      <div class="mem" id="mEm">🎉</div>
+      <div class="mt" id="mT">أحسنت!</div>
+      <div class="msc" id="mSc">10/10</div>
+      <div class="mmsg" id="mMsg">عمل ممتاز!</div>
+      <button class="mcl" onclick="document.getElementById('modal').classList.remove('show')">إغلاق ✕</button>
+    </div>
+  </div>
+
+  <!-- Hero Banner -->
+  <div class="hero" style="background:linear-gradient(135deg,#1a1a2e 0%,#2c1810 45%,#7b241c 100%);color:#fff;padding:1.2rem 1rem 1rem;text-align:center;position:relative;overflow:hidden; padding-top: 50px;">
+    <div style="position:absolute;font-family:'Noto Serif SC',serif;font-size:14rem;opacity:.03;top:-3rem;left:50%;transform:translateX(-50%);pointer-events:none;">汉语</div>
+    <div class="badge">🇨🇳 NEW HSK 3.0</div>
+    <div style="font-size:2.6rem;font-family:'Noto Serif SC',serif;color:#d4ac0d;text-shadow:0 2px 8px rgba(0,0,0,.3);line-height:1.2;">新HSK 1</div>
+    <div id="hero-subtitle" style="font-size:1.1rem;color:#fff;font-weight:700;margin-top:.2rem;">تعلم اللغة الصينية</div>
+    <div id="hero-desc" style="color:rgba(255,255,255,.7);font-size:.85rem;margin-bottom:.8rem;">المستوى الأول — 500 كلمة · 15 موضوعاً · قواعد كاملة</div>
+    <div style="max-width:360px;margin:0 auto;background:rgba(255,255,255,.15);border-radius:50px;height:8px;overflow:hidden;">
+      <div id="gbar" style="height:100%;width:0%;background:linear-gradient(90deg,#d4ac0d,#f1c40f);border-radius:50px;transition:width .6s;"></div>
+    </div>
+    <div id="glbl" style="font-size:.75rem;color:rgba(255,255,255,.6);margin-top:.35rem;">ابدأ رحلتك! انقر على أي كلمة لتحفظها 🎯</div>
+  </div>
+
+  <!-- التطبيق الرئيسي -->
+  <div id="app">
+    <div id="sidebar">
+      <div class="nav-logo">
+        <div class="nav-logo-zh">汉语</div>
+        <div class="nav-logo-ar">HSK 1 — المنهج الشامل</div>
+      </div>
+      <div id="main_nav"></div>
+    </div>
+    <div id="content">
+      <div id="main_area"></div>
+      <div style="text-align:center;padding:1.5rem;color:#aaa;font-size:.8rem;border-top:1px dashed #ddd;margin-top:2rem;">
+        <p>© 2026 <strong>Hossam Aldeen Hassan</strong> — جميع الحقوق محفوظة 🇨🇳</p>
+      </div>
+    </div>
+  </div>
+  <script src='data/data.js'></script>
+  <script src='data/full_dict.js'></script>
+  <script src='js/app.js'></script>
+
+</body>
+
+</html>
